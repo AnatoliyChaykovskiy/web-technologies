@@ -1,0 +1,85 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    padding: 24px;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #233047;
+    background: #f4f6fa;
+}
+
+.sizing {
+    display: inline-block;
+    vertical-align: top;
+    width: 300px;
+    padding: 20px;
+    margin: 20px;
+    border: 5px solid;
+    background: #e8f0ff;
+}
+
+.content {
+    box-sizing: content-box;
+    border-color: #456db3;
+    /* Загальна ширина: 300 + 2 * 20 + 2 * 5 = 350px. */
+}
+
+.border {
+    box-sizing: border-box;
+    border-color: #31816b;
+    /* Загальна ширина: 300px*/
+}
+
+.overflow-examples {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding-bottom: 100px;
+}
+
+.overflow {
+    width: 220px;
+    max-height: 80px;
+    border: 2px solid #52647f;
+    padding: 8px;
+    background: white;
+}
+
+.overflow p {
+    margin-bottom: 0;
+}
+
+.visible { overflow: visible; }
+.hidden { overflow: hidden; }
+.scroll { overflow: scroll; }
+.auto { overflow: auto; }
+
+nav ul {
+    padding: 0;
+    list-style: none;
+}
+
+nav li {
+    display: inline-block;
+    margin-right: 4px;
+}
+
+nav a {
+    display: block;
+    padding: 10px 20px;
+    color: white;
+    background: #354f7a;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background: #5279b3;
+}
+
+/* display:none прибирає елемент із потоку документа і не залишає для нього місця.
+   На відміну від visibility:hidden, де місце зберігається. */
+nav li.hidden-item {
+    display: none;
+}

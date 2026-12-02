@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна 5 — box-sizing, overflow, display</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>1. Властивість box-sizing</h1>
+        <div class="sizing content">
+            <strong>content-box</strong>
+            <p>Загальна ширина: 300 + 40 + 10 = 350px.</p>
+        </div>
+        <div class="sizing border">
+            <strong>border-box</strong>
+            <p>Загальна ширина: 300px.</p>
+        </div>
+
+        <h1>2. Властивість overflow</h1>
+        <section class="overflow-examples">
+            <div class="overflow visible"><strong>overflow: visible</strong><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse tincidunt libero quam. Morbi porttitor sem eu elementum sodales.</p></div>
+            <div class="overflow hidden"><strong>overflow: hidden</strong><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse tincidunt libero quam. Morbi porttitor sem eu elementum sodales.</p></div>
+            <div class="overflow scroll"><strong>overflow: scroll</strong><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse tincidunt libero quam. Morbi porttitor sem eu elementum sodales.</p></div>
+            <div class="overflow auto"><strong>overflow: auto</strong><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse tincidunt libero quam. Morbi porttitor sem eu elementum sodales.</p></div>
+        </section>
+        <h1>3. Властивість display — меню</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Lorem</a></li>
+                <li><a href="#about">Lorem</a></li>
+                <li class="hidden-item"><a href="#hidden">Dorem</a></li>
+                <li><a href="#projects">Lorem</a></li>
+                <li><a href="#contacts">Lorem</a></li>
+            </ul>
+        </nav>
+    </main>
+</body>
+</html>

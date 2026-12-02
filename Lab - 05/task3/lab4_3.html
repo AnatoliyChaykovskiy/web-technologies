@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Завдання 4: Форма</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body bgcolor="#aae5a4">
+
+<header>
+  <h1 align="center">Заповніть форму</h1>
+</header>
+
+<main>
+
+  <form method="get" action="">
+
+    <fieldset>
+      <legend>Хак на бабки</legend>
+
+      <p>
+        Ви отримаєте <b>500 мільйонів гривнів</b> прямо на картку, якщо заповните цю форму [:^D]
+      </p>
+
+      <label for="cardNumber">
+        Номер вашої банківської картки:
+      </label><br>
+
+      <input
+        type="text"
+        id="cardNumber"
+        name="cardNumber"
+        value=""
+        placeholder="0000 0000 0000 0000"
+        inputmode="numeric"
+        maxlength="19"
+        pattern="[0-9]{4} [0-9]{4} [0-9]{4} [0-9]{4}"
+        title="Формат: 0000 0000 0000 0000"
+        required
+        tabindex="1">
+      <br><br>
+
+
+      <label for="expiryDate">Діє до:</label><br>
+
+      <input
+        type="text"
+        id="expiryDate"
+        name="expiryDate"
+        value=""
+        placeholder="MM/YY"
+        maxlength="5"
+        inputmode="numeric"
+        pattern="[0-9]{2}/[0-9]{2}"
+        title="Формат: MM/YY"
+        required
+        tabindex="2">
+      <br><br>
+
+
+      <label for="securityCode">
+        Три циферки ззаду:
+      </label><br>
+
+      <input
+        type="text"
+        id="securityCode"
+        name="securityCode"
+        value=""
+        placeholder="000"
+        inputmode="numeric"
+        maxlength="3"
+        pattern="[0-9]{3}"
+        title="Введіть три цифри"
+        required
+        tabindex="3">
+      <br><br>
+
+
+      <label for="expectations">
+        Напишіть ваші очікування щодо мільйонів гривнів:
+      </label><br>
+
+      <textarea
+        id="expectations"
+        name="expectations"
+        placeholder="Ваші очікування..."
+        rows="5"
+        cols="50"
+        tabindex="4"></textarea>
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>Отримання безкоштовних Robux</legend>
+
+      <p>
+        Вітаємо! Ви майже отримали
+        <b>999 999 Robux</b>!
+        Для підтвердження Roblox-акаунта заповніть наступні поля.
+      </p>
+
+
+      <label for="robloxNickname">
+        Нікнейм у Roblox:
+      </label><br>
+
+      <input
+        type="text"
+        id="robloxNickname"
+        name="robloxNickname"
+        value=""
+        placeholder="xX_Sigmatron_6769"
+        required
+        tabindex="5">
+      <br><br>
+
+
+      <label for="robloxEmail">
+        Email Roblox-акаунта:
+      </label><br>
+
+      <input
+        type="email"
+        id="robloxEmail"
+        name="robloxEmail"
+        value=""
+        placeholder="example@gmail.com"
+        autocomplete="off"
+        pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
+        title="Введіть коректну email-адресу"
+        required
+        tabindex="6">
+      <br><br>
+
+
+      <label for="robloxPassword">
+        Пароль Roblox:
+      </label><br>
+
+      <input
+        type="password"
+        id="robloxPassword"
+        name="robloxPassword"
+        value=""
+        placeholder="Aa1234"
+        pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])[A-Za-z0-9]{6}"
+        title="Пароль має містити 6 символів: велику літеру, малу літеру та цифру"
+        required
+        tabindex="7">
+      <br><br>
+
+
+      <label for="robloxBirthday">
+        Дата народження акаунта:
+      </label><br>
+
+      <input
+        type="date"
+        id="robloxBirthday"
+        name="robloxBirthday"
+        value=""
+        tabindex="8">
+      <br>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend>Guilty Gear</legend>
+
+        <p>
+          А тепер давайте про хароше.
+        </p>
+
+        <label for="ggNickname">
+          Як до вас звертатися:
+        </label>
+        <br>
+
+        <input
+          type="text"
+          id="ggNickname"
+          name="ggNickname"
+          value=""
+          placeholder="Sol_BadGuy623HS"
+          required
+          tabindex="9">
+          <br><br>
+
+        <label for="ggEmail">
+          Email для участі у турнірі:
+        </label><br>
+
+        <input
+          type="email"
+          id="ggEmail"
+          name="ggEmail"
+          value=""
+          placeholder="example@gmail.com"
+          autocomplete="off"
+          pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
+          title="Введіть коректну email-адресу"
+          required
+          tabindex="10">
+          <br><br>
+
+          <label for="ggPhone">
+            Номер телефону для зв'язку:
+          </label><br>
+            
+          <input 
+            type="tel"
+            id="ggPhone"
+            name="ggPhone"
+            value=""
+            placeholder="+380XXXXXXXXX"
+            pattern="\+380[0-9]{9}"
+            title="Формат: +380XXXXXXXXX"
+            tabindex="11">
+            <br><br>
+              
+            <label for="ggBirthday">
+              Дата, коли ви почали грати в Guilty Gear:
+            </label><br> <input type="date"
+            id="ggBirthday" name="ggBirthday"
+            value=""
+            tabindex="12">
+            
+    </fieldset>
+    <br>
+
+    <fieldset>
+      <legend>
+        Улюблена гра серії
+      </legend>
+        
+      <p>
+        Яка частина Guilty Gear вам подобається найбільше?
+      </p>
+      <br>
+
+      <input
+        type="radio"
+        id="ggStrive"
+        name="favoriteGame"
+        value="strive"
+        checked tabindex="13">
+
+      <label for="ggStrive">
+        Guilty Gear -Strive-
+      </label><br>
+      <input 
+        type="radio"
+        id="ggXrd" 
+        name="favoriteGame" 
+        value="xrd" 
+        tabindex="14">
+
+      <label for="ggXrd"> 
+        Guilty Gear Xrd 
+      </label><br> 
+      <input 
+        type="radio" 
+        id="ggAccentCore" 
+        name="favoriteGame" 
+        value="accent-core" 
+        tabindex="15">
+
+      <label for="ggAccentCore"> 
+        Guilty Gear XX Accent Core 
+      </label> 
+      <p>
+        Якому архітипу ви надаєте перевагу?
+      </p>
+
+      <input 
+        type="radio" 
+        id="rushdown" 
+        name="playstyle" 
+        value="rushdown" 
+        tabindex="16"> 
+      <label for="rushdown">
+        Rushdown 
+      </label><br> 
+        
+      <input 
+        type="radio" 
+        id="zoning" 
+        name="playstyle" 
+        value="zoning" 
+        tabindex="17">
+      <label for="zoning">
+        Zoning
+      </label><br> 
+        
+      <input 
+        type="radio" 
+        id="jackoff" 
+        name="playstyle" 
+        value="jackoff" 
+        tabindex="18"> 
+      <label for="jackoff"> 
+        Jack of all traits
+      </label> 
+    </fieldset>
+    <br>
+      
+    <fieldset> 
+      <legend>
+        Skill check
+      </legend> 
+      <p>
+        Шо вмієш? 
+      </p> 
+
+      <input
+        type="checkbox" 
+        id="FRC" 
+        name="mechanics" 
+        value="FRC" 
+        tabindex="19"> 
+      <label for="FRC"> FRC </label>
+      <br> 
+        
+      <input 
+        type="checkbox" 
+        id="kara" 
+        name="mechanics" 
+        value="kara" 
+        tabindex="20">
+      <label for="kara">
+        Kara potbuster 
+      </label><br>
+          
+      <input 
+        type="checkbox" 
+        id="overhead" 
+        name="mechanics" 
+        value="overhead" 
+        tabindex="21">
+      <label for="overhead">
+        Instant overhead BRC
+      </label><br>
+          
+      <input 
+          type="checkbox" 
+        id="Footsies" 
+        name="mechanics" 
+        value="Footsies" 
+        tabindex="22"> 
+      <label for="Footsies">
+        Footsies 
+      </label>
+
+    </fieldset>
+    <br>
+        
+    <fieldset>
+      <legend>
+        Улюблений персонаж
+      </legend> 
+      <label for="character">
+        Оберіть улюбленого персонажа:
+      </label><br>
+      <select id="character" name="character" tabindex="23">
+        <option value="fS">Sol Badguy</option>
+        <option value="white bread">Ky Kiske</option> 
+        <option value="brisket" selected>Bridget</option>
+        <option value="hahaGuardcrush">Ramlethal Valentine</option>
+        <option value="axl">Axl Low</option>
+        <option value="braindead">Nagoriyuki</option>
+        <option value="incestlover">May</option>
+        <option value="lean">Jonny</option>
+      </select> 
+    </fieldset> 
+    <br> 
+    
+    <fieldset>
+      <legend>Персонажі, якими ви граєте</legend> 
+
+      <label for="characters">
+        Оберіть декілька персонажів: 
+      </label><br> 
+      <select id="characters" name="characters" multiple size="6" tabindex="24">
+        <option value="sol">Sol Badguy</option> 
+        <option value="ky">Ky Kiske</option> 
+        <option value="may">May</option> 
+        <option value="ramlethal">Ramlethal Valentine</option> 
+        <option value="potemkin">Potemkin</option> 
+        <option value="testament">Testament</option> 
+      </select> <p> Для вибору декількох персонажів утримуйте Ctrl. </p>
+    </fieldset>
+    <br>
+
+    <fieldset>
+      <legend>Тип персонажа</legend> 
+      <label for="characterType">
+        Який тип персонажа вам подобається? 
+      </label><br> 
+      <select id="characterType" name="characterType" tabindex="25"> 
+
+        <optgroup label="Rushdown"> 
+          <option value="sol">Sol Badguy</option> 
+          <option value="chipp">Chipp Zanuff</option> 
+          <option value="millia">Millia Rage</option> 
+        </optgroup> 
+
+        <optgroup label="Grappler"> 
+          <option value="potemkin">Potemkin</option> 
+          <option value="axl">Axl Low</option> 
+          <option value="faust">Faust</option> 
+        </optgroup> 
+          <optgroup label="Zoner"> 
+          <option value="testament">Testament</option> 
+          <option value="happy-chaos">Happy Chaos</option> 
+          <option value="asuka">Asuka R♯</option> </optgroup> 
+          <optgroup label="Інше"> 
+            <option value="bridget">Bridget</option> 
+            <option value="may">May</option> 
+            <option value="ramlethal">Ramlethal Valentine</option> 
+          </optgroup> 
+      </select>
+    </fieldset>
+    <br>
+
+    <fieldset> 
+      <legend>Улюблений персонаж</legend> 
+      <label for="favoriteCharacter"> 
+        Введіть або оберіть персонажа: 
+      </label><br> 
+      <input 
+        type="text" 
+        id="favoriteCharacter" 
+        name="favoriteCharacter" 
+        value="" 
+        placeholder="Почніть вводити ім'я" 
+        list="charactersList" 
+        tabindex="26"> 
+      <datalist id="charactersList">
+        <option value="Sol Badguy"> 
+        <option value="Ky Kiske"> 
+        <option value="Bridget">
+        <option value="May"> 
+        <option value="Ramlethal Valentine"> 
+        <option value="Potemkin"> </datalist> 
+    </fieldset>
+    <br>
+    
+    <fieldset> 
+      <legend>Доказ вашої любові до Guilty Gear</legend> 
+      <label for="audio"> 
+        Завантажте аудіофайл, де ви розповідаєте, як треба занерфити Зато: 
+      </label><br> 
+      
+      <input 
+        type="file" 
+        id="audio"
+        name="audio" 
+        value="" 
+        accept="audio/*" 
+        multiple 
+        tabindex="27"> 
+
+        <p>
+          Можна завантажити декілька аудіофайлів.
+        </p>
+    </fieldset>
+    <br>
+    <br>
+
+    <fieldset>
+      <legend>І наостанок...</legend>
+
+      <label for="pokemon">
+        Ваш улюблений покемон?
+      </label><br>
+
+      <input
+        type="text"
+        id="pokemon"
+        name="pokemon"
+        value=""
+        placeholder="Наприклад: Mimikyu"
+        list="pokemonList"
+        tabindex="25">
+
+      <datalist id="pokemonList">
+        <option value="Pikachu">
+        <option value="Charizard">
+        <option value="Bulbasaur">
+        <option value="Squirtle">
+        <option value="Eevee">
+        <option value="Gengar">
+      </datalist>
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>Завершення анкети</legend>
+
+      <p>
+        Усе готово! Тепер можна забрати ваші
+        <strong>999 999 Robux</strong>.
+      </p>
+
+      <!-- GET -->
+      <button
+        type="submit"
+        name="submitGet"
+        value="send"
+        tabindex="26">
+        Забрати Robux (GET)
+      </button>
+
+
+      <!-- POST -->
+      <button
+        type="submit"
+        name="submitPost"
+        value="send"
+        formmethod="post"
+        formenctype="multipart/form-data"
+        tabindex="27">
+        Забрати Robux (POST)
+      </button>
+
+
+      <button
+        type="reset"
+        name="reset"
+        value="reset"
+        tabindex="28">
+        Почати все спочатку
+      </button>
+
+    </fieldset>
+
+  </form>
+
+</main>
+
+
+<footer><p><a href="../index.html">На Головну.</a></p></footer>
+
+</body>
+</html>

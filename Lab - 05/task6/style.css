@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 28px 16px;
+    font-family: Arial, sans-serif;
+    color: #182b42;
+    background-color: #1b2a41;
+    background-image: url("../img/il_570xN.5492070820_2elo.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+main {
+    max-width: 900px;
+    min-width: 320px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.88);
+    border-radius: 14px;
+    /* Якщо вікно вужче за 320px, min-width не дозволить контейнеру звузитися,
+       тому з'явиться горизонтальна прокрутка. */
+}
+
+header {
+    padding: 18px;
+    color: white;
+    background: linear-gradient(120deg, #24476b, #4d8d9a);
+    border-radius: 10px;
+}
+
+section {
+    margin-top: 22px;
+    padding: 16px;
+    background: rgba(230, 239, 247, 0.8);
+    border-radius: 10px;
+}
+
+.tag-row div {
+    display: inline;
+    width: 200px;
+    height: 100px;
+    margin-right: 8px;
+    padding: 5px;
+    background: #c3d9e8;
+    /* width і height не діють на звичайні inline-елементи. */
+}
+
+.span-list span {
+    display: block;
+    width: 150px;
+    margin: 5px 0;
+    padding: 7px;
+    background: #b7d8ce;
+}
+
+.repeat-grid > div {
+    height: 200px;
+    padding: 12px;
+    border: 1px solid #6e8298;
+    background-color: #f8fbff;
+    background-image: url("../img/v1pluh.webp");
+    background-size: 60px 60px;
+}
+
+.repeat-x { background-repeat: repeat-x; }
+.repeat-y { background-repeat: repeat-y; }
+/* space розміщує цілі копії з проміжками; round масштабує копії, щоб заповнити область. */
+.repeat-space { background-repeat: space; }
+.repeat-round { background-repeat: round; }
+
+.scale {
+    display: inline-block;
+    width: 300px;
+    height: 200px;
+    margin: 8px;
+    padding: 12px;
+    vertical-align: top;
+    border: 2px solid #3f5875;
+    background-image: url("../img/v1pluh.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #10243b;
+    font-weight: bold;
+}
+
+.contain { background-size: contain; }
+.cover { background-size: cover; }
+
+.attachment {
+    max-height: 150px;
+    overflow: auto;
+    margin: 12px 0;
+    padding: 12px;
+    border: 2px solid #60758b;
+    background-color: rgba(255, 255, 255, 0.75);
+    background-image: url("../img/v1pluh.webp");
+    background-size: 60px 60px;
+    background-repeat: repeat;
+}
+
+.scroll-bg { background-attachment: scroll; }
+.local-bg { background-attachment: local; }
+
+footer {
+    margin-top: 20px;
+    padding: 10px;
+    text-align: center;
+}

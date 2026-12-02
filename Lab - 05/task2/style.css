@@ -1,0 +1,64 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 18px;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    text-align: center;
+    font-size: 25px;
+}
+
+th,
+td {
+    border: 2px solid white;
+    height: 116px;
+    padding: 15px;
+}
+
+thead th {
+    background-color: #d99c9c;
+    color: white;
+    font-weight: bold;
+}
+
+thead th:first-child {
+    background-color: #f0dada;
+}
+
+thead th:nth-child(4) {
+    background-color: #963b3b;
+}
+
+thead th:nth-child(5) {
+    background-color: #642323;
+}
+
+tbody th {
+    background-color: #bd5250;
+    color: white;
+    text-align: left;
+    font-weight: normal;
+}
+
+tbody tr:nth-child(odd) td {
+    background-color: #e3b8b8;
+}
+
+tbody tr:nth-child(even) td {
+    background-color: #f0dada;
+}
+
+td {
+    color: #555;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}

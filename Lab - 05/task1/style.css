@@ -1,0 +1,122 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+}
+
+div {
+    width: 500px;
+    max-width: 100%;
+    padding: 20px;
+    color: white;
+    background-color: rgb(255, 165, 0);
+}
+
+h1 {
+    margin: 0 0 20px;
+    font-size: 25px;
+    font-weight: 900;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.main-list > li {
+    --h: 44px;
+    row-gap: 10px;
+    margin-bottom: 15px;
+    padding: 10px 15px;
+    background-color: rgb(103, 158, 128);
+}
+
+.main-list li {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 10px;
+    align-items: start;
+}
+
+.main-list li::before {
+    content: "";
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: start;
+    height: var(--h);
+    aspect-ratio: 1 / 1;
+    background: var(--icon) center / contain no-repeat;
+}
+
+.main-list li > span {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: start;
+    line-height: 1.2;
+}
+
+/* ---------- Пункти першого рівня ---------- */
+
+.main-list > li {
+    --h: 44px;                  /*розмір*/
+    row-gap: 10px;
+    margin-bottom: 15px;
+    padding: 5px 0;
+}
+
+.main-list > li > span {
+    padding: 10px 15px;
+    color: white;
+    background-color: rgb(199, 124, 106);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* ---------- Вкладений список ---------- */
+
+.main-list ul {
+    grid-column: 2;
+    grid-row: 2;
+    padding-left: 12px;
+    gap: 8px;
+    padding: 0px 12px 0px 12px;
+}
+
+.main-list ul li {
+    --h: 36px;                  /*розмір*/
+    margin-bottom: 8px;
+    padding: 0;
+    font-size: 17px;
+    font-style: italic;
+    background-color: rgb(153, 180, 102);
+}
+
+.main-list ul span {
+    padding: 8px 12px;
+    background-color: rgb(218, 106, 32);
+}
+
+/* ---------- Іконки 1-го рівня ---------- */
+
+.main-list > li:nth-child(1)::before { --icon: url("../img/rule.svg"); }
+.main-list > li:nth-child(2)::before { --icon: url("../img/rule.svg"); }
+
+/* ---------- Іконки 2-го рівня: I*/
+
+.main-list > li:nth-child(1) ul li:nth-child(1)::before { --icon: url("../img/ad_units.svg"); }
+.main-list > li:nth-child(1) ul li:nth-child(2)::before { --icon: url("../img/airplane_ticket.svg"); }
+.main-list > li:nth-child(1) ul li:nth-child(3)::before { --icon: url("../img/hotel.svg"); }
+.main-list > li:nth-child(1) ul li:nth-child(4)::before { --icon: url("../img/car_rental.svg"); }
+
+/* ---------- Іконки 2-го рівня: II*/
+
+.main-list > li:nth-child(2) ul li:nth-child(1)::before { --icon: url("../img/local_bar.svg"); }
+.main-list > li:nth-child(2) ul li:nth-child(2)::before { --icon: url("../img/casino.svg"); }
+.main-list > li:nth-child(2) ul li:nth-child(3)::before { --icon: url("../img/museum.svg"); }
+.main-list > li:nth-child(2) ul li:nth-child(4)::before { --icon: url("../img/festival.svg"); }

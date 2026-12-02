@@ -1,0 +1,34 @@
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+    color: #203047;
+    background: linear-gradient(135deg, #e6eef8, #f5eaf0);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+nav a {
+    display: block;
+    padding: 16px;
+    border-radius: 10px;
+    color: white;
+    background: #354f7a;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+nav a:hover {
+    background: #5279b3;
+}
